@@ -1,3 +1,5 @@
+> **Archived.** This repo is no longer maintained. Its functionality now lives in [ifc-lite](https://github.com/LTplus-AG/ifc-lite): client-side IFC parsing and geometry run in the browser with `@ifc-lite/parser` and `@ifc-lite/geometry`.
+
 # IfcOpenShell WASM + Next.js Implementation Guide
 
 A complete implementation guide and working demo for integrating **IfcOpenShell WebAssembly** with **Next.js** applications. This repository demonstrates how to build web-based IFC file processing capabilities without server dependencies.
